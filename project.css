@@ -1,0 +1,220 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.main{
+    background-color: rgb(255, 255, 255);
+}
+nav{
+    position: fixed;
+    /* margin: ; */
+    padding: 25px 0px 0px 20px;
+    left: 0;
+    background-color: white;
+    width: 22%;
+    height: 100%;
+    box-shadow: 5px 5px 10px #dcdcdc88;
+}
+.ad{
+    width: 100;
+}
+.aside-up img{
+    height: 120px;
+    border-radius: 7px;
+    margin-bottom: 30px;
+}
+.aside-up h1{
+    font-weight: 200;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.aside-up p{
+    font-size: 17px;
+    margin-bottom: 20px;
+    opacity: 0.4;
+}
+.aside-middle{
+    
+}
+.aside-middle p{
+    margin-bottom: 20px;
+}
+.aside-middle p:hover{
+    background-color: gray;
+}
+.con{
+    /* background-color: rgba(233, 232, 232, 0.888) */
+    padding: 25px 15px 20px 15px;
+    background-color: rgb(230, 230, 230);
+    margin-left: 300px;
+    float: right;
+}
+.main-con{
+
+}
+.main-con h1{
+    font-size: 35px;
+    font-weight: 200;
+    margin-bottom: 35px;
+}
+.title{
+    display: flex;
+    margin-bottom: 20px;
+}
+.title p{
+    margin-right: 15px;
+}
+.title span{
+    background-color: white;
+    padding: 10px 15px;
+}
+.title span:hover{
+    background-color: lightgrey;
+    cursor: pointer;
+}
+.all-con{
+    background-color: black !important;
+    color: white;
+}
+.all-con:hover{
+    background-color: lightgrey !important;
+    color: black;
+}
+.br{
+    background-color: lightgray;
+    height: 5px;
+}
+.img-main{
+    margin-top: 15px;
+}
+.img-con{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.img-sub{
+    background-color: white;
+}
+.img-sub img{
+    height: 210px;
+    width: 305px;
+}
+.img-sub img:hover{
+    background-color: white !important;
+    opacity: 0.6 !important;
+}
+.text{
+    background-color: white;
+    width: 305px;
+    margin: 0px;
+    padding: 15px 20px;
+}
+.text header{
+    margin-bottom: 20px;
+    font-weight: 600px;
+}
+.title p{
+    text-align: justify;
+}
+.count{
+    text-align: center !important;
+    display: flex;
+}
+.count a{
+    text-decoration: none;
+    color: black;
+    padding: 8px 17px;
+}
+.count a:hover{
+    background-color: black;
+    color: white;
+}
+.one{
+    background-color: black;
+    color: white !important;
+}
+.one:hover{
+    background-color: lightgray !important;
+    color: black !important;
+}
+.photo{
+    
+}
+.photo img{
+    justify-content: space-between;
+    width: 465px;
+    height: 300px;
+    margin-bottom: 35px;
+}
+.photo-img{
+    display: flex;
+    justify-content: space-between;
+}
+.photo h1{
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: 400;
+}
+.photo p{
+    text-align: justify;
+    margin-bottom: 40px;
+}
+.tech{
+    margin-bottom: 40px;
+}
+.tech h2{
+    font-weight: normal;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.tech p{
+    margin-bottom: 10px;
+}
+.percent{
+    background-color: silver;
+}
+.block-percent1{
+    background-color: grey;
+    width: 95%;
+    height: 35px;
+    text-align: center;
+    padding-top: 7px;
+    color: white;
+}
+.block-percent2{
+    background-color: grey;
+    width: 85%;
+    height: 35px;
+    text-align: center;
+    padding-top: 7px;
+    color: white;
+}
+.block-percent3{
+    background-color: grey;
+    width: 80%;
+    height: 35px;
+    text-align: center;
+    padding-top: 7px;
+    color: white;
+}
+.dr{
+    background-color: grey;
+    color: white;
+    margin: 30px 0px;
+    width: 20%;
+    padding: 15px 25px;
+}
+.dr:hover{
+    background-color: lightgrey;
+    color: black;
+}
+.charges{
+
+}
+.charges-con{
+    opacity: 0.4;
+    justify-content: space-between;
+    
+}
